@@ -5,9 +5,9 @@ This document provides an overview of versioning, release dates, and scan metada
 
 ## 📦 SCA App (Frontend + Backend)
 
-| Component | Version | Release Date | Dependencies |
-|-----------|---------|--------------|--------------|
-| SCA App   | `x.x.x` | `yyyy-mm-dd` | NA           |
+| Version | Release Date | Dependencies |
+|---------|--------------|--------------|
+| `x.x.x` | `yyyy-mm-dd` | NA           |
 
 ---
 
