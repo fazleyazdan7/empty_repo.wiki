@@ -1,5 +1,5 @@
 # 📘 Release Notes
-This document provides an overview of versioning, release dates, and scan metadata for various components of the SCA system.
+This document provides an overview of versioning, release dates, and dependencies info for various components of the CV SCA system.
 
 ---
 
@@ -13,9 +13,9 @@ This document provides an overview of versioning, release dates, and scan metada
 
 ## 💻 CLI
 
-| Component | Version | Release Date | Dependencies   | Version   |
-|-----------|---------|--------------|----------------|----------------|
-| CLI       | `x.x.x` | `yyyy-mm-dd` | `cv-lib-core`  | 1.0.87   |
+| Version | Release Date | Dependencies   | Version   |
+|---------|--------------|----------------|----------------|
+| `x.x.x` | `yyyy-mm-dd` | `cv-lib-core`  | 1.0.87   |
 
 ---
 
@@ -45,5 +45,5 @@ This document provides an overview of versioning, release dates, and scan metada
 
 ---
 
-> ✏️ _Note: Replace all `x.x.x` and `yyyy-mm-dd` placeholders with actual version and release/scan dates._
+> ✏️ _testing._
 
