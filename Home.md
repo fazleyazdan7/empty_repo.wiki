@@ -39,7 +39,7 @@
 | ***nexb***     | `03-05-2025`   |
 
 ---
-## CV Service External 
+## 🌐 CV Service External 
 | Dependencies   | Version   |
 |----------------|----------------|
 | `cv-lib-core`  | `1.0.87`   |
