@@ -1,47 +1,47 @@
 # 📘 Release Notes
-This document provides an overview of versioning, release dates, and dependencies info for various components of the CV SCA system.
+Overview of component versions, release dates, and their dependencies in the **CV SCA System**
 
 ---
 
-## 📦 SCA App (Frontend + Backend)
+## 📦 CV SCA App (Frontend + Backend)
 
 | Version | Release Date | Dependencies |
 |---------|--------------|--------------|
-| `x.x.x` | `yyyy-mm-dd` | NA           |
+| `x.x.x` | `dd-mm-yyyy` | NA           |
 
 ---
 
-## 💻 CLI
+## 💻 CV SCA CLI
 
 | Version | Release Date | Dependencies   | Version   |
 |---------|--------------|----------------|----------------|
-| `x.x.x` | `yyyy-mm-dd` | `cv-lib-core`  | 1.0.87   |
+| `x.x.x` | `dd-mm-yyyy` | `cv-lib-core`  | `1.0.87`   |
 
 ---
 
-## 🧠 Knowledge Base (service external)
+## 🧠 CV SCA Knowledge Base
 
-### 🔍 Last Scan Dates per Registry
+#### Last Scan Dates per Registry 🔍
 
 | Registry | Last Scan Date |
 |----------|----------------|
-| npm      | `yyyy-mm-dd`   |
-| maven    | `yyyy-mm-dd`   |
-| pypi     | `yyyy-mm-dd`   |
-| nuget    | `yyyy-mm-dd`   |
-| crates   | `yyyy-mm-dd`   |
-| julia    | `yyyy-mm-dd`   |
-| vcpkg    | `yyyy-mm-dd`   |
-| conan    | `yyyy-mm-dd`   |
-| soldeer  | `yyyy-mm-dd`   |
-| nvd      | `yyyy-mm-dd`   |
-| osv      | `yyyy-mm-dd`   |
-| nexb     | `yyyy-mm-dd`   |
+| ***npm***      | `18-06-2025`   |
+| ***maven***    | `03-05-2025`   |
+| ***pypi***     | `03-05-2025`   |
+| ***nuget***    | `03-05-2025`   |
+| ***crates***   | `03-05-2025`   |
+| ***julia***    | `18-06-2025`   |
+| ***vcpkg***    | `02-06-2025`   |
+| ***conan***    | `02-06-2025`   |
+| ***soldeer***  | `03-07-2025`   |
+| ***nvd***      | `03-07-2025`   |
+| ***osv***      | `03-07-2025`   |
+| ***nexb***     | `03-05-2025`   |
 
-### 🧩 Dependencies
+#### CV Service External 
 | Dependencies   | Version   |
 |----------------|----------------|
-| `cv-lib-core`  | 1.0.87   |
+| `cv-lib-core`  | `1.0.87`   |
 
 ---
 
