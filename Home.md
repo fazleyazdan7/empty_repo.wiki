@@ -1,5 +1,5 @@
 # 📘 Release Notes
-Overview of component versions, release dates, and their dependencies in the **CV SCA System**
+***Overview of component versions, release dates, and their dependencies in the CV SCA System***
 
 ---
 
@@ -38,12 +38,13 @@ Overview of component versions, release dates, and their dependencies in the **C
 | ***osv***      | `03-07-2025`   |
 | ***nexb***     | `03-05-2025`   |
 
-#### CV Service External 
+---
+## CV Service External 
 | Dependencies   | Version   |
 |----------------|----------------|
 | `cv-lib-core`  | `1.0.87`   |
 
----
+
 
 > ✏️ _testing._
 
