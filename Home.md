@@ -21,7 +21,7 @@
 
 ## 🧠 CV SCA Knowledge Base
 
-#### Last Scan Dates per Registry 🔍
+#### 🔍 Last Scan Dates per Registry 
 
 | Registry | Last Scan Date |
 |----------|----------------|
